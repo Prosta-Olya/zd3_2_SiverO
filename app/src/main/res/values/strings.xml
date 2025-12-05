@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">zd3_1_Siver</string>
+    <string name="tv">МОБИЛЬНОЕ TV</string>
+    <string name="sign_in">Sign In</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="my_quests">My quests</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="details">Details</string>
+</resources>
